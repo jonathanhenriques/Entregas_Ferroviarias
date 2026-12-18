@@ -10,26 +10,25 @@ config_version=5
 
 [application]
 
-config/name="Entregas_Ferroviárias"
+config/name="Trilhos do Amanhã"
+run/main_scene="res://game/app/main.tscn"
 config/features=PackedStringArray("4.6", "GL Compatibility")
-config/icon="res://icon.svg"
-
-[autoload]
-
-GameManager="*uid://supglwgitkjb"
+config/icon="res://game/app/icon.svg"
 
 [display]
 
-window/size/viewport_width=1920
-window/size/viewport_height=1080
-window/size/mode=3
+window/size/viewport_width=1440
+window/size/viewport_height=900
+window/size/window_width_override=1280
+window/size/window_height_override=800
 window/subwindows/embed_subwindows=false
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
+window/size/min_width=960
+window/size/min_height=600
 
 [dotnet]
 
-project/assembly_name="Entregas_Ferroviárias"
+project/assembly_name="Trilhos do Amanhã"
 
 [physics]
 
@@ -40,3 +39,4 @@ project/assembly_name="Entregas_Ferroviárias"
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.07, 0.12, 0.12, 1)

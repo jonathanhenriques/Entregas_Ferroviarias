@@ -2,3 +2,7 @@
 .godot/
 /android/
 entregas_ferroviarias_v*.txt
+build/
+docs/screenshots/*.png.import
+__pycache__/
+*.pyc
